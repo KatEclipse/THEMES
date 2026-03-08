@@ -1,0 +1,53 @@
+{
+    "manifest": {
+        "version": "1.2.7",
+        "author": "Project_Sappire",
+        "license": "Unlicense",
+        "name": "Purple Frosted Glass",
+        "updater": ""
+    },
+    "background": {
+        "overlay_alpha": 120,
+        "url": "https://i.imgur.com/7JcdddO.jpeg",
+        "blur_radius": 25
+    },
+    "fonts": {
+        "*": "https://github.com/google/fonts/raw/main/ofl/pangolin/Pangolin-Regular.ttf"
+    },
+    "simple_colors": {
+        "active_channel": -16744193,
+        "accent": -16744193,
+        "mention_highlight": 637681285,
+        "background_secondary": 0,
+        "background": 0,
+        "background_floating": -1610612736,
+        "statusbar": 0
+    },
+    "colors": {
+        "brand": -16744193,
+        "brand_new_500": -16744193,
+        "primary_dark_400": -1473806643,
+        "primary_dark_360": -1624801587,
+        "uikit_btn_compound_color_selector_dark": -4351543,
+        "primary_dark_300": -1608024371,
+        "uikit_btn_compound_color_selector_light": -8110684,
+        "uikit_settings_item_text_color_dark": -4351543,
+        "uikit_settings_item_text_color_light": -8110684,
+        "abc_tint_switch_track": -1607762510,
+        "link": -16744193,
+        "link_500": -16744193,
+        "primary_dark_200": -4351543,
+        "input_background": -1926791475,
+        "white_500": -4351543
+    },
+    "drawable_tints": {
+        "ic_sidebar_notifications_on_dark_24dp": -16744193,
+        "ic_sidebar_notifications_off_dark_24dp": -4351543,
+        "ic_sidebar_pins_off_dark_24dp": -4351543,
+        "ic_sidebar_pins_on_dark_24dp": -16744193,
+        "ic_thread": -4351543,
+        "drawable_overlay_channels_selected_dark": -16744193,
+        "drawable_overlay_channels_dark": -4351543
+    },
+    "raws": {}
+}
